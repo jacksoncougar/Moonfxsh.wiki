@@ -1,1 +1,0 @@
-The header file of a map file always starts at the beggining of the file and has a fixed length of 2048 bytes.
