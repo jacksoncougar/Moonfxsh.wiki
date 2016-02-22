@@ -1,3 +1,4 @@
+The RenderState block is 5 bytes long and contains 2 values. The first is a byte representing the D3DRENDERSTATETYPE and the second value is the input for that state (ie, bool, short, int, or float).
 
     typedef enum _D3DRENDERSTATETYPE {
 
