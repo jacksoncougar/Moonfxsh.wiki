@@ -1,5 +1,17 @@
 The RenderState block is 5 bytes long and contains 2 values. The first is a byte representing the D3DRENDERSTATETYPE and the second value is the input for that state (ie, bool, short, int, or float).
 
+    struct RenderState
+    {
+        _D3DRENDERSTATETYPE type; // byte
+        union Value;
+        {
+            byte[4] bytes;
+            short[2] shorts;
+            int intValue;
+            float floatValue;
+        }
+    };
+
     typedef enum _D3DRENDERSTATETYPE {
 
     // Simple render states that are processed by D3D immediately:
